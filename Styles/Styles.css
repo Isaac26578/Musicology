@@ -13,11 +13,77 @@ body {
   
 h1 {
     font-family: 'Roboto Condensed', sans-serif;
+    color: #ffffff;
+}
+
+p{
+    color: #ffffff;
 }
 
 header{
     background-color: black;
+    display: flex;
     flex-direction: row;
+    align-items: center;
+    justify-content:space-between;
+    padding: 15px 50px;
+    
+}
+
+
+header .logo {
+    height: 45px;
+}
+
+header .search {
+    width: 24px;
+    cursor: pointer;
+}
+
+/* Primera sección (Hero) */
+.hero {
+    width: 100%;
+    height: 600px; /* Altura del banner, puedes ajustarla según tu pantalla */
+    /* Fíjate en el '../' porque el CSS está dentro de la carpeta Styles */
+    background-image: url('../assets/images/background.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end; /* Baja el texto hacia la parte inferior */
+    padding: 0 50px 80px 50px;
+}
+
+.hero-contenido {
+    max-width: 550px;
+}
+
+.hero-contenido h1 {
+    font-size: 75px;
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.hero-contenido p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.btn-register {
+    display: inline-block;
+    background-color: #e8631c;
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 12px 45px;
+    border-radius: 4px;
+}
+
+.btn-register:hover {
+    background-color: #cf5210;
 }
 
 
